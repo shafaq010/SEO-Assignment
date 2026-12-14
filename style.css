@@ -506,3 +506,68 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* INTERNAL TEXT LINKS */
+
+.text-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--secondary);
+    font-weight: 600;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.text-link:hover {
+    color: var(--primary);
+}
+
+
+/* MENU CTA */
+
+.menu-cta {
+    text-align: center;
+    margin-top: 35px;
+    color: var(--text);
+}
+
+
+/* SOCIAL MEDIA LINKS */
+
+.social-links {
+    margin-top: 30px;
+}
+
+.social-links h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.social-links a,
+.external-links a {
+    display: inline-block;
+    color: var(--secondary);
+    text-decoration: none;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.social-links a:hover,
+.external-links a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+
+/* FOOTER EXTERNAL LINKS */
+
+.external-links {
+    margin: 15px 0;
+    color: #4b2e24;
+}
+
+.external-links a {
+    color: black;
+}
